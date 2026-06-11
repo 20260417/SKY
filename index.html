@@ -1,1 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 명언</title>
+    <style>
+        body {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="message">조용히 하고 들어.....</p>
+    <button onclick="showRandomMessage()">눌러서 확인하기</button>
 
+    <script>
+        function showRandomMessage() {
+            const messages = [
+                "말할까 말까 할때는 말하지 마라",
+                "될 때로 되라",
+                "상대방이 날 이유없이 싫어한다면 싫어할만한 이유를 만들어줘라.",
+                "그럴 수도 있지",
+                "니 마음대로 해라"
+            ];
+            document.getElementById("message").innerText = messages[Math.floor(Math.random() * messages.length)];
+        }
+    </script>
+</body>
+</html>
